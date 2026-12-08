@@ -1,8 +1,3 @@
-Copy the text below. It contains the actual Markdown symbols (`#`, `**`, `*`) as plain text.
-
-markdown
-
-````markdown
 # 🎓 Smart Internship & Placement Management System
 
 **A Full-Stack Web Application for Managing Student Internships, Applications, Placements, and Performance Analytics.**
